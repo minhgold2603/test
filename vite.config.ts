@@ -5,6 +5,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base:'/chamcongexcel2026/',
+    
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
