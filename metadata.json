@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Bảng Chấm Công QR",
+  "description": "Hệ thống chấm công bằng mã QR, tự động tính công và đồng bộ dữ liệu đám mây dựa trên mẫu Excel chuẩn.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
